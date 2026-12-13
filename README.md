@@ -52,4 +52,8 @@ Most of the repositories here are coursework, study notes, and small projects. I
   <img width="100%" alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/sjy0630/sjy0630/output/github-contribution-grid-snake.svg" />
 </picture>
 
+<p align="center">
+  <img width="480" src="./profile/nailong-matrix.gif" alt="Two laughing Nailongs in a GitHub contribution grid" />
+</p>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=95&section=footer" alt="footer" />
